@@ -1,0 +1,28 @@
+name: SunShadeClans
+version: 1.0
+main: br.com.sunshade.clans.SunShadeClans
+api-version: 1.13 # Ou 1.20 dependendo do seu server
+authors: [Voce]
+
+commands:
+  clan:
+    description: Comandos principais do clã
+    usage: /clan
+    aliases: [c, gang, fac]
+    permission: sunshadeclans.use
+    permission-message: "§cVocê não tem permissão para usar comandos de clã."
+
+  clanadmin:
+    description: Comandos administrativos
+    usage: /clanadmin
+    permission: sunshadeclans.admin
+    permission-message: "§cApenas administradores."
+
+permissions:
+  sunshadeclans.use:
+    description: Permite usar comandos de clã
+    default: true # IMPORTANTE: Isso libera para todos os players
+
+  sunshadeclans.admin:
+    description: Permite gerenciar clãs
+    default: op

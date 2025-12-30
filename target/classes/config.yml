@@ -1,0 +1,7 @@
+database:
+  type: "sqlite"  # <--- Mude para "mysql" se quiser usar o banco externo
+  host: "localhost"
+  port: 3306
+  database: "sunshade_db"
+  username: "root"
+  password: ""

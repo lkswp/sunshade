@@ -1,0 +1,196 @@
+general:
+  prefix: "<gradient:#00d2ff:#3a7bd5><b>SunShade</b></gradient> <dark_gray>»</dark_gray> "
+  no_permission: "<gradient:#ff4b2b:#ff416c><b>ERRO!</b></gradient> <gray>Você não possui as credenciais necessárias."
+  only_players: "<red>Apenas jogadores podem executar este comando."
+  error_sound: "ENTITY_VILLAGER_NO"
+  success_sound: "UI_TOAST_CHALLENGE_COMPLETE"
+
+clan:
+  no_clan: "<yellow>⚠</yellow> <gray>Você é um lobo solitário. <click:suggest_command:'/clan criar '><hover:show_text:'<green>Clique para criar!'><green><b>Crie seu Clã</b></green></hover></click>"
+  usage_create: "<red>Sintaxe incorreta! <gray>Use: <yellow>/clan criar <TAG> <Nome>"
+  already_has_clan: "<red>Você já jurou lealdade a um clã."
+  name_exists: "<red>Este nome ou sigla já está registrado nos livros de história."
+  tag_too_long: "<red>A sigla deve ser curta e impactante (Máx: 4 letras)."
+  created_title: "<gradient:#ffd700:#ff8c00><b>IMPÉRIO FUNDADO</b></gradient>"
+  created_subtitle: "<gray>A lenda de <white>{name} <gray>começa agora."
+  created_chat:
+    - "<br>"
+    - " <gradient:#ffd700:#ff8c00><b>✦ NOVO IMPÉRIO ✦</b></gradient>"
+    - ""
+    - " <gray>O clã <white>{name} <gray>foi estabelecido."
+    - " <gray>Soberano: <white>Você"
+    - ""
+    - " <yellow>Use <white>/clan <yellow>para governar."
+    - "<br>"
+
+economy:
+  usage: "<red>Uso correto: <gray>/clan depositar <valor>"
+  invalid_amount: "<red>O valor inserido é inválido."
+  no_funds: "<red>Seus bolsos estão vazios para essa transação."
+  deposited:
+    - "<green><b>$</b> <gray>Você depositou <gradient:#55ff55:#00aa00><b>${amount}</b></gradient> <gray>no tesouro."
+  new_balance: "<gray>Novo saldo do clã: <gradient:#ffd700:#ff8c00><b>${balance}</b></gradient>"
+  vault_error: "<dark_red>Erro Crítico:</dark_red> <gray>Banco central offline (Vault não encontrado)."
+
+cmd:
+  help:
+    - "<br>"
+    - " <gradient:#00d2ff:#3a7bd5><b>GUIA DO COMANDANTE</b></gradient> <dark_gray>━━━━━━━━</dark_gray>"
+    - ""
+    - " <dark_gray>▪</dark_gray> <click:run_command:'/clan info'><hover:show_text:'<gray>Clique para executar'><aqua>/clan info</aqua> <gray>- Painel geral.</hover></click>"
+    - " <dark_gray>▪</dark_gray> <click:suggest_command:'/clan criar '><hover:show_text:'<gray>Clique para preencher'><aqua>/clan criar</aqua> <gray>- Fundar clã.</hover></click>"
+    - " <dark_gray>▪</dark_gray> <click:suggest_command:'/clan convidar '><hover:show_text:'<gray>Clique para preencher'><aqua>/clan convidar</aqua> <gray>- Recrutar.</hover></click>"
+    - " <dark_gray>▪</dark_gray> <click:suggest_command:'/clan depositar '><hover:show_text:'<gray>Clique para preencher'><aqua>/clan depositar</aqua> <gray>- Financiar.</hover></click>"
+    - " <dark_gray>▪</dark_gray> <click:run_command:'/clan territorio'><hover:show_text:'<gray>Clique para executar'><aqua>/clan territorio</aqua> <gray>- Gerir terras.</hover></click>"
+    - " <dark_gray>▪</dark_gray> <click:run_command:'/clan guerra'><hover:show_text:'<gray>Clique para executar'><red>/clan guerra</red> <gray>- Declarar ataque.</hover></click>"
+    - " <dark_gray>▪</dark_gray> <click:run_command:'/clan upgrade'><hover:show_text:'<gray>Clique para executar'><aqua>/clan upgrade</aqua> <gray>- Evoluir nível.</hover></click>"
+    - " <dark_gray>▪</dark_gray> <click:run_command:'/clan pvp'><hover:show_text:'<gray>Clique para executar'><aqua>/clan pvp</aqua> <gray>- Alternar combate.</hover></click>"
+    - " <dark_gray>▪</dark_gray> <aqua>/clan [promover/rebaixar/expulsar]</aqua>"
+    - " <dark_gray>▪</dark_gray> <aqua>/clan sair</aqua>"
+    - ""
+  leave_success: "<green>Você abandonou seu posto e saiu do clã."
+  leave_disband: "<red><b>O CLÃ FOI DISSOLVIDO!</b> <gray>Como último membro, você apagou a história do clã ao sair."
+  leave_leader: "<red>Um Imperador não abandona seu trono. <gray>Passe a liderança antes ou dissolva o clã."
+  target_not_in_clan: "<red>Este jogador não pertence às suas fileiras."
+
+info:
+  header: "<br> <gradient:#00d2ff:#3a7bd5><b>ESTATÍSTICAS: {clan}</b></gradient> <dark_gray>━━━━━━━━━━</dark_gray>"
+  leader: " <gray>Líder: <white>{leader}"
+  stats: " <gray>Nível: <white>{tier} <gray>• Infl: <yellow>{influence} <gray>• Banco: <green>${balance}"
+  pvp_status: " <gray>Status Bélico: {status}"
+  members: " <gray>Exército: <aqua>{count} <gray>membros"
+  footer: "<br>"
+
+notification:
+  promoted_title: "<gradient:#55ff55:#aaff55><b>PROMOÇÃO!</b></gradient>"
+  promoted_subtitle: "<gray>Nova patente: <white>{role}"
+  promoted_chat: "<green><b>⬆</b> <gray>Sua dedicação foi reconhecida. Você agora é <green><b>{role}</b></green>!"
+  demoted_title: "<gradient:#ffaa00:#ffff55>REBAIXADO</gradient>"
+  demoted_subtitle: "<gray>Nova patente: <white>{role}"
+  demoted_chat: "<yellow><b>⬇</b> <gray>Sua patente foi ajustada para <yellow>{role}</yellow>."
+  kicked_title: "<gradient:#ff4b2b:#ff416c>EXPULSO</gradient>"
+  kicked_subtitle: "<gray>Você foi removido do clã."
+  kicked_chat: "<red><b>✖</b> <gray>Você não faz mais parte do clã <white>{clan}<gray>."
+
+invite:
+  usage: "<red>Uso: /clan convidar <jogador>"
+  must_be_official: "<red>Apenas Oficiais têm autoridade para recrutar."
+  player_not_found: "<red>Jogador não localizado."
+  player_has_clan: "<red>Este guerreiro já serve a outro estandarte."
+  self_invite: "<red>Você já está aqui."
+  sent: "<green><b>✉</b> <gray>Proposta enviada para <white>{player}<gray>."
+  received_title: "<gradient:#00d2ff:#3a7bd5><b>CONVOCAÇÃO</b></gradient>"
+  received_chat:
+    - "<br>"
+    - " <gradient:#00d2ff:#3a7bd5><b>CONVITE REAL</b></gradient>"
+    - ""
+    - " <gray>O clã <white>{clan} <gray>requer sua presença."
+    - " <gray>Junte-se a nós e conquiste o mundo."
+    - ""
+  buttons: "    <click:run_command:'/clan aceitar'><hover:show_text:'<green>Juntar-se'><gradient:#55ff55:#00aa00><b>[ ACEITAR ]</b></gradient></hover></click>      <click:run_command:'/clan recusar'><hover:show_text:'<red>Recusar'><gradient:#ff4b2b:#ff416c><b>[ RECUSAR ]</b></gradient></hover></click>"
+  no_pending: "<gray>Sua caixa de correio está vazia."
+  clan_deleted: "<red>O clã que te convidou caiu em ruínas."
+  accepted_self: "<green><b>✔</b> <gray>Você agora carrega o estandarte de <white>{clan}<gray>!"
+  accepted_broadcast: "<green><b>+</b> <white>{player} <gray>agora faz parte da família."
+  refused: "<yellow><b>✖</b> <gray>Você recusou a oferta."
+
+territory:
+  wrong_world: "<red>As leis do SunShade não alcançam esta dimensão."
+  enemy_land: "<gradient:#ff4b2b:#ff416c><b>TERRITÓRIO INIMIGO!</b></gradient> <gray>Propriedade de: <white>{clan}"
+  limit_reached: "<red>Seu clã atingiu a expansão máxima para este nível."
+  no_money: "<red>Cofre insuficiente. Necessário: <green>${cost}"
+  no_influence: "<red>Influência insuficiente. Necessário: <yellow>{cost}"
+  rank_needed: "<red><b>Acesso Negado.</b> <gray>Evolua seu clã para <gradient:#ffaa00:#ffff55>Guilda</gradient>."
+  confirm_claim:
+    - "<br>"
+    - " <gradient:#55ff55:#00aa00><b>CONFIRMAR CONQUISTA?</b></gradient>"
+    - " <gray>Local: <aqua>X:{x}, Z:{z} <gray>(Centro)"
+    - " <gray>Custo: <green>${money} <gray>+ <yellow>{influence} Infl."
+    - ""
+    - "       <click:run_command:'/clan confirmarterritorio'><hover:show_text:'<green>Pagar e Conquistar'><gradient:#55ff55:#00aa00><b>[ CONFIRMAR ]</b></gradient></hover></click> "
+    - "<br>"
+  confirm_unclaim:
+    - "<br>"
+    - " <gradient:#ff4b2b:#ff416c><b>ABANDONAR TERRAS?</b></gradient>"
+    - " <gray>Local: <aqua>X:{x}, Z:{z} <gray>(Centro)"
+    - " <gray>Reembolso: <green>${refund}"
+    - ""
+    - "       <click:run_command:'/clan confirmarterritorio'><hover:show_text:'<red>Abandonar e Receber Reembolso'><gradient:#ff4b2b:#ff416c><b>[ CONFIRMAR ]</b></gradient></hover></click> "
+    - "<br>"
+  claimed: "<green>✔ <gray>Terras anexadas ao império!"
+  unclaimed: "<yellow>⚠ <gray>Terras abandonadas. Reembolso recebido: <green>${refund}"
+  no_pending: "<red>Nenhuma ação de território pendente."
+
+upgrade:
+  max_level: "<gradient:#b3ffab:#12fff7><b>ÁPICE ALCANÇADO!</b></gradient> <gray>Vocês são lendas."
+  missing_item: "<red>Falta um tributo necessário: <aqua>{item}"
+  success_broadcast:
+    - "<br>"
+    - " <gradient:#ffd700:#ff8c00><b>⚜ ASCENSÃO DE IMPÉRIO ⚜</b></gradient>"
+    - ""
+    - " <gray>O clã <white>{clan} <gray>evoluiu para {tier}<gray>!"
+    - " <gray>Tremei diante de seu novo poder."
+    - "<br>"
+
+pvp:
+  friendly_fire_block: "<green><b>🛡</b> <gray>Fogo amigo bloqueado! ({clan})"
+  toggle_on: "<red><b>⚔</b> <gray>Fogo Amigo: <red><b>ATIVADO</b> <gray>(Perigo!)"
+  toggle_off: "<green><b>🛡</b> <gray>Fogo Amigo: <green><b>PROTEGIDO</b>"
+  leader_only: "<red>Apenas o Líder pode alterar as leis de guerra."
+
+# --- GUERRA (NEXUS) ---
+war:
+  started_broadcast:
+    - "<br>"
+    - " <gradient:#ff0000:#8b0000><b>⚔ GUERRA DECLARADA ⚔</b></gradient>"
+    - ""
+    - " <gray>O clã <white>{defender} <gray>está sob ataque do clã <white>{attacker}!"
+    - " <gray>Local da Batalha: <red>X: {x}, Z: {z}"
+    - " <yellow>O Nexus está vulnerável! Defendam-se!"
+    - "<br>"
+
+  nexus_hit: "<red>⚠ SEU NEXUS ESTÁ SENDO ATACADO! ⚠"
+
+  # Nova mensagem de Saque
+  nexus_looted:
+    - " <green><b>💰 ESPÓLIO DE GUERRA:</b>"
+    - " <gray>O clã <white>{attacker} <gray>saqueou:"
+    - " <gray>• <green>${money}"
+    - " <gray>• <yellow>{influence} Pontos de Influência"
+
+  nexus_destroyed:
+    - "<br>"
+    - " <gradient:#ff0000:#000000><b>☠ IMPÉRIO DESTRUÍDO ☠</b></gradient>"
+    - ""
+    - " <gray>O Nexus do clã <white>{clan} <gray>foi estilhaçado!"
+    - " <gray>O clã será dissolvido em <red>15 segundos<gray>."
+    - " <dark_red>FIM DE JOGO."
+    - "<br>"
+
+  not_in_territory: "<red>Você precisa estar dentro do território inimigo para declarar guerra."
+  own_territory: "<red>Você não pode declarar guerra contra si mesmo."
+  not_enough_online: "<red>O clã inimigo precisa de pelo menos <b>{count}</b> membros online."
+  already_at_war: "<red>Este território já está em zona de guerra!"
+  protected: "<red>🛡 <b>TERRENO PROTEGIDO</b> <gray>(Use /clan guerra para invadir)"
+  nexus_protected: "<red>🛡 <b>NEXUS INVULNERÁVEL</b> <gray>(Declare guerra primeiro!)"
+
+admin:
+  help:
+    - "<yellow>--- Admin SunShade ---"
+    - "<gray>/clanadmin settier <Nome> <TIER>"
+    - "<gray>/clanadmin setbalance <Nome> <Valor>"
+    - "<gray>/clanadmin setinfluence <Nome> <Valor>"
+    - "<gray>/clanadmin delete <Tag> <white>- Apagar clã"
+    - "<gray>/clanadmin setwarmin <Valor> <white>- Min players guerra"
+  updated: "<green>Dados do clã {clan} alterados com sucesso."
+  not_found: "<red>Clã {clan} não encontrado no registro."
+  clan_deleted: "<green>O clã {clan} foi deletado administrativamente."
+  war_min_set: "<green>Mínimo de jogadores para guerra definido para: <yellow>{amount}"
+# ... (Mantenha o resto igual)
+
+# Adicione no final ou na seção 'clan'
+influence:
+  kill_gain: "<green>+10 Influência <gray>por eliminar um rival de <white>{victim}<gray>."
+  death_loss: "<red>-10 Influência <gray>pela morte de um membro."
+  sacrifice_success: "<gradient:gold:yellow><b>SACRIFÍCIO ACEITO!</b></gradient> <gray>Você ofertou <aqua>{item} <gray>e ganhou <yellow>+{amount} Influência<gray>."
+  sacrifice_invalid: "<red>O Nexus rejeita este item. Apenas riquezas puras são aceitas."
