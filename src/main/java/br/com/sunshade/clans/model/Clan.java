@@ -45,13 +45,13 @@ public class Clan {
     }
 
     public boolean canClaimTerritory() {
-        return this.tier != ClanTier.BANDO;
+        return true;
     }
 
     // --- CONFIGURAÇÃO DE LIMITES DE TERRENO ---
     public int getMaxClaims() {
         switch (tier) {
-            case BANDO: return 0;
+            case BANDO: return 1;
             case ORDEM: return 5;
             case GUILDA: return 25;  // <-- ALTERADO PARA 25
             case IMPERIO: return 50;
